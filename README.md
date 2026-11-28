@@ -226,7 +226,7 @@ This is generated automatically by the workflow in [snake.yml](.github/workflows
 
 <strong>Console Version:</strong> `v2026.08`
 
-<strong>Last Updated:</strong> <!--LAST_UPDATED--> 2026-11-27 15:54 UTC
+<strong>Last Updated:</strong> <!--LAST_UPDATED--> 2026-11-28 14:49 UTC
 
 <i>"Build. Deploy. Scale."</i>
 
